@@ -1,0 +1,11 @@
+git add ..venv/
+.idea/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+dist/
+build/
+.env
+.venv
